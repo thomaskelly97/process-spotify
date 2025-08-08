@@ -1,0 +1,27 @@
+[
+  {
+    "ts": "2016-10-16T19:16:19Z",
+    "platform": "WebPlayer (websocket RFC6455)",
+    "ms_played": 30035,
+    "conn_country": "US",
+    "ip_addr": "1.0.0.0",
+    "master_metadata_track_name": "When You Love Someone - Acoustic",
+    "master_metadata_album_artist_name": "James TW",
+    "master_metadata_album_album_name": "When You Love Someone",
+    "spotify_track_uri": "spotify:track:3wm0791j8FPkG7RUYljgr8",
+    "episode_name": null,
+    "episode_show_name": null,
+    "spotify_episode_uri": null,
+    "audiobook_title": null,
+    "audiobook_uri": null,
+    "audiobook_chapter_uri": null,
+    "audiobook_chapter_title": null,
+    "reason_start": "unknown",
+    "reason_end": "unknown",
+    "shuffle": false,
+    "skipped": false,
+    "offline": false,
+    "offline_timestamp": null,
+    "incognito_mode": false
+  }
+]
